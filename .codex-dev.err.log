@@ -1,0 +1,104 @@
+⚠ Attempted to load @next/swc-win32-x64-msvc, but an error occurred: \\?\C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node is not a valid Win32 application.
+\\?\C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node
+⨯ Error: Event handlers cannot be passed to Client Component props.
+  <... href=... style={{...}} onMouseEnter={function onMouseEnter} onMouseLeave=... children=...>
+                                           ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '1623083573'
+}
+⨯ Error: Event handlers cannot be passed to Client Component props.
+  <... href=... style={{...}} onMouseEnter=... onMouseLeave={function onMouseLeave} children=...>
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '1625435509'
+}
+⨯ Error: Event handlers cannot be passed to Client Component props.
+  <... href=... style={{...}} onMouseEnter={function onMouseEnter} onMouseLeave=... children=...>
+                                           ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2092761595'
+}
+⨯ Error: Event handlers cannot be passed to Client Component props.
+  <... href=... style={{...}} onMouseEnter=... onMouseLeave={function onMouseLeave} children=...>
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2527913659'
+}
+⨯ Error: Event handlers cannot be passed to Client Component props.
+  <... href=... style={{...}} onMouseEnter={function onMouseEnter} onMouseLeave=... children=...>
+                                           ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2092761595'
+}
+⨯ Error: Event handlers cannot be passed to Client Component props.
+  <... href=... style={{...}} onMouseEnter=... onMouseLeave={function onMouseLeave} children=...>
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2527913659'
+}
+[browser] Uncaught Error: Event handlers cannot be passed to Client Component props.
+  <... href=... style={{...}} onMouseEnter={function onMouseEnter} onMouseLeave=... children=...>
+                                           ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+    at stringify (<anonymous>:1:18)
+    at stringify (<anonymous>:1:18)
+    at stringify (<anonymous>:1:18)
+    at stringify (<anonymous>:1:18)
+    at RootLayout (about://React/Server/webpack-internal:///(rsc)/./src/app/layout.tsx?0:60:92)
+⨯ Error: Event handlers cannot be passed to Client Component props.
+  <... href=... style={{...}} onMouseEnter={function onMouseEnter} onMouseLeave=... children=...>
+                                           ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2092761595'
+}
+⨯ Error: Event handlers cannot be passed to Client Component props.
+  <... href=... style={{...}} onMouseEnter=... onMouseLeave={function onMouseLeave} children=...>
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2527913659'
+}
+[browser] Uncaught Error: Event handlers cannot be passed to Client Component props.
+  <... href=... style={{...}} onMouseEnter={function onMouseEnter} onMouseLeave=... children=...>
+                                           ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+    at stringify (<anonymous>:1:18)
+    at stringify (<anonymous>:1:18)
+    at stringify (<anonymous>:1:18)
+    at stringify (<anonymous>:1:18)
+    at RootLayout (about://React/Server/webpack-internal:///(rsc)/./src/app/layout.tsx?0:60:92)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+^C

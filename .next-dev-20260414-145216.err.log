@@ -1,0 +1,503 @@
+⚠ Attempted to load @next/swc-win32-x64-msvc, but an error occurred: \\?\C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node is not a valid Win32 application.
+\\?\C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+⨯ src\app\layout.tsx
+`next/font` error:
+Unknown weight `300` for font `Instrument Sans`.
+Available weights: `400`, `500`, `600`, `700`, `variable`
+⨯ src\app\layout.tsx
+`next/font` error:
+Unknown weight `300` for font `Instrument Sans`.
+Available weights: `400`, `500`, `600`, `700`, `variable`
+⨯ src\app\layout.tsx
+`next/font` error:
+Unknown weight `300` for font `Instrument Sans`.
+Available weights: `400`, `500`, `600`, `700`, `variable`
+⨯ src\app\layout.tsx
+`next/font` error:
+Unknown weight `300` for font `Instrument Sans`.
+Available weights: `400`, `500`, `600`, `700`, `variable`
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+⚠ Attempted to load @next/swc-win32-x64-msvc, but an error occurred: \\?\C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node is not a valid Win32 application.
+\\?\C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node
+[browser] src\app\layout.tsx
+`next/font` error:
+Unknown weight `300` for font `Instrument Sans`.
+Available weights: `400`, `500`, `600`, `700`, `variable` 
+⨯ src\app\layout.tsx
+`next/font` error:
+Unknown weight `300` for font `Instrument Sans`.
+Available weights: `400`, `500`, `600`, `700`, `variable`
+⨯ src\app\layout.tsx
+`next/font` error:
+Unknown weight `300` for font `Instrument Sans`.
+Available weights: `400`, `500`, `600`, `700`, `variable`
+[browser] Uncaught Error: `next/font` error:
+Unknown weight `300` for font `Instrument Sans`.
+Available weights: `400`, `500`, `600`, `700`, `variable`
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\cache\webpack\server-development\3.pack.gz_' -> 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\cache\webpack\server-development\3.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\cache\webpack\client-development\4.pack.gz_' -> 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\cache\webpack\client-development\4.pack.gz'
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Uncaught ChunkLoadError: Loading chunk app/technology/page failed.
+(error: http://localhost:3000/_next/static/chunks/app/technology/page.js)
+    at TechnologyPage (about://React/Server/webpack-internal:///(rsc)/./src/app/technology/page.tsx?78:142:106)
+[browser] Uncaught ChunkLoadError: Loading chunk app/technology/page failed.
+(error: http://localhost:3000/_next/static/chunks/app/technology/page.js)
+    at TechnologyPage (about://React/Server/webpack-internal:///(rsc)/./src/app/technology/page.tsx?90:142:106)
+[browser] Uncaught ChunkLoadError: Loading chunk app/layout failed.
+(timeout: http://localhost:3000/_next/static/chunks/app/layout.js)
+    at RootLayout (about://React/Server/webpack-internal:///(rsc)/./src/app/layout.tsx?7:48:92)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\cache\webpack\server-development\7.pack.gz_' -> 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\cache\webpack\server-development\7.pack.gz'
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+⚠ Attempted to load @next/swc-win32-x64-msvc, but an error occurred: \\?\C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node is not a valid Win32 application.
+\\?\C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\cache\webpack\client-development\9.pack.gz_' -> 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\cache\webpack\client-development\9.pack.gz'
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\server\app-paths-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\server\\app-paths-manifest.json',
+  page: '/'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Restoring pack failed from C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\cache\webpack\client-development.pack.gz: Error: incorrect header check
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\server\app-paths-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\server\\app-paths-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\spec-extension|request=|../next-url from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\spec-extension|request=|../error from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\spec-extension|request=|./cookies from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\next-url.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\error.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\spec-extension\cookies.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web|request=|../../shared/lib/i18n/detect-domain-locale from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web|request=|../../shared/lib/router/utils/format-next-pathname-info from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web|request=|../../shared/lib/get-hostname from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web|request=|../../shared/lib/router/utils/get-next-pathname-info from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\spec-extension|request=|next/dist/compiled/@edge-runtime/cookies from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web|request=|../../shared/lib/get-hostname from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web|request=|../../shared/lib/i18n/detect-domain-locale from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web|request=|../../shared/lib/router/utils/format-next-pathname-info from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web|request=|../../shared/lib/router/utils/get-next-pathname-info from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\get-hostname.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\i18n\detect-domain-locale.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\format-next-pathname-info.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\get-next-pathname-info.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./remove-trailing-slash from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./add-path-prefix from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./add-path-suffix from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./add-locale from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|../../i18n/normalize-locale-path from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./remove-path-prefix from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|node|1=|require|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|modules=[|0=|node_modules|]|fallback=|false|exportsFields=[|0=|exports|]|importsFields=[|0=|imports|]|descriptionFiles=[|0=|package.json|]|extensions=[|0=|.js|1=|.json|2=|.node|]|enforceExtensions=|false|symlinks=|true|mainFields=[|0=|main|]|mainFiles=[|0=|index|]|roots=[|]|preferRelative=|false|preferAbsolute=|false|restrictions=[|]|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./path-has-prefix from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./remove-trailing-slash from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./add-path-suffix from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./add-path-prefix from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./add-locale from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|../../i18n/normalize-locale-path from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./remove-path-prefix from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\add-path-suffix.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\add-locale.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\i18n\normalize-locale-path.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\remove-path-prefix.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for ResolverCachePlugin|normal|default|conditionNames=[|0=|...|]|alias=[|server-only$=|next/dist/compiled/server-only/index|client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/client-only$=|next/dist/compiled/client-only/index|next/dist/compiled/server-only=|next/dist/compiled/server-only/index|next=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next|]|fullySpecified=|false|dependencyType=|commonjs|path=|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils|request=|./path-has-prefix from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/modules|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\compiled\@edge-runtime\cookies\index.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js?kind=PAGES&page=%2F_error&preferredRegion=&absolutePagePath=.%2Fnode_modules%5Cnext%5Cdist%5Cpages%5C_error.js&absoluteAppPath=next%2Fdist%2Fpages%2F_app&absoluteDocumentPath=next%2Fdist%2Fpages%2F_document&middlewareConfigBase64=e30%3D! from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\route-modules\pages\pages-handler.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\route-kind.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\templates\helpers.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\get-page-files.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\encode-uri-path.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\lib\trace\utils.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\pretty-bytes.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\app-render\interop-default.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\instrumentation\utils.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\page-path\normalize-data-path.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\lib\cache-control.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\render-result.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\add-path-prefix.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\remove-trailing-slash.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|javascript/dynamic|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@swc\helpers\cjs\_interop_require_default.cjs from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|javascript/dynamic|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@swc\helpers\cjs\_interop_require_wildcard.cjs from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\page-path\denormalize-page-path.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\page-path\normalize-page-path.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\is-thenable.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\path-has-prefix.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\batcher.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\lib\lru-cache.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\invariant-error.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\html-bots.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\parse-path.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\side-effect.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\utils\warn-once.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\page-path\normalize-path-sep.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\page-path\ensure-leading-slash.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\detached-promise.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\stream-utils\encoded-tags.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\cache-busting-search-param.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\is-dynamic.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\next-url.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\get-hostname.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\i18n\detect-domain-locale.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\format-next-pathname-info.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\get-next-pathname-info.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\add-path-suffix.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\add-locale.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\i18n\normalize-locale-path.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for FlagDependencyExportsPlugin|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\remove-path-prefix.js from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js?kind=PAGES&page=%2F_error&preferredRegion=&absolutePagePath=.%2Fnode_modules%5Cnext%5Cdist%5Cpages%5C_error.js&absoluteAppPath=next%2Fdist%2Fpages%2F_app&absoluteDocumentPath=next%2Fdist%2Fpages%2F_document&middlewareConfigBase64=e30%3D!|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\route-modules\pages\module.compiled.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\pages\_document.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\pages\_app.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\route-modules\pages\pages-handler.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\route-kind.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\templates\helpers.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\pages\_error.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\constants.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\get-page-files.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\htmlescape.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\is-error.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\route-modules\pages\vendored\contexts\html-context.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\encode-uri-path.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\lib\trace\tracer.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\lib\trace\utils.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\pretty-bytes.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\utils.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\lib\trace\constants.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\format-url.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\request-meta.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\app-render\interop-default.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\instrumentation\utils.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\page-path\normalize-data-path.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\response-cache\index.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\lib\cache-control.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\redirect-status.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\constants.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\send-payload.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\render-result.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\response-cache\utils.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\client\components\redirect-status-code.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\is-bot.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\add-path-prefix.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\remove-trailing-slash.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\head.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|javascript/dynamic|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@swc\helpers\cjs\_interop_require_default.cjs|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\compiled\@opentelemetry\api\index.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|javascript/dynamic|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\@swc\helpers\cjs\_interop_require_wildcard.cjs|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\compiled\fresh\index.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\modern-browserslist-target.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\entry-constants.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\page-path\denormalize-page-path.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\page-path\normalize-page-path.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\is-plain-object.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\is-thenable.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\querystring.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\path-has-prefix.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\batcher.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\lib\lru-cache.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\output\log.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\scheduler.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\response-cache\types.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\lib\etag.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\stream-utils\node-web-streams-helper.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\pipe-readable.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\invariant-error.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\html-bots.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\parse-path.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\side-effect.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\route-modules\pages\vendored\contexts\head-manager-context.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\utils\warn-once.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\index.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\page-path\normalize-path-sep.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\page-path\ensure-leading-slash.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\detached-promise.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\lib\picocolors.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\stream-utils\encoded-tags.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\stream-utils\uint8array-helpers.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\errors\constants.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\client\components\app-router-headers.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\cache-busting-search-param.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\spec-extension\adapters\next-request.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\client-component-renderer-logger.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\sorted-routes.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\is-dynamic.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\hash.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\utils.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\spec-extension\request.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\base-http\helpers.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\interception-routes.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\app-paths.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\segment.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\next-url.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\error.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\server\web\spec-extension\cookies.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\get-hostname.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\i18n\detect-domain-locale.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\format-next-pathname-info.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\get-next-pathname-info.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\add-path-suffix.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\add-locale.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\i18n\normalize-locale-path.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js??ruleSet[1].rules[17].oneOf[8].use[0]!C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\shared\lib\router\utils\remove-path-prefix.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/codeGeneration|C:\Users\DELL\Downloads\Rent AI Web\rentai-web\node_modules\next\dist\compiled\@edge-runtime\cookies\index.js|webpack-runtime from pack: Error: invalid stored block lengths
+<w> [webpack.cache.PackFileCacheStrategy] Restoring failed for Compilation/assets|chunk/_error from pack: Error: invalid stored block lengths
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: invalid stored block lengths
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json',
+  page: '/'
+}
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\routes-manifest.json'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\DELL\\Downloads\\Rent AI Web\\rentai-web\\.next\\dev\\routes-manifest.json'
+}

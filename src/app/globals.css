@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --c-teal:    #89A8B2;
+  --c-steel:   #B3C8CF;
+  --c-blush:   #E5E1DA;
+  --c-paper:   #F1F0E8;
+  --c-ink:     #1A2D33;
+  --c-ink-2:   #3D5560;
+  --c-ink-3:   #6E8A92;
+  --c-border:  #CEC9C0;
+  --c-surface: #FAFAF5;
+  --c-white:   #FFFFFF;
+  --c-success: #4A8C6E;
+  --c-warning: #B8923A;
+  --c-data:    #5A7E8C;
+
+  /* Backward-compatible aliases for older route sections */
+  --teal: var(--c-teal);
+  --steel: var(--c-steel);
+  --blush: var(--c-blush);
+  --paper: var(--c-paper);
+  --ink: var(--c-ink);
+  --ink-light: var(--c-ink-2);
+  --ink-muted: var(--c-ink-3);
+  --border: var(--c-border);
+  --white: var(--c-white);
+  --font-display: var(--font-cormorant);
+  --font-body: var(--font-instrument);
+  --font-mono: var(--font-jetbrains);
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--c-paper);
+  color: var(--c-ink);
+  font-family: var(--font-instrument), system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+::selection {
+  background: var(--c-teal);
+  color: var(--c-white);
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--c-border); border-radius: 2px; }
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 128px 128px;
+}
+
+section { overflow: hidden; }
+
+:focus-visible {
+  outline: 2px solid var(--c-teal);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Nav link hover underline */
+.nav-link {
+  position: relative;
+  color: var(--c-ink-2);
+  transition: color 150ms ease;
+  text-decoration: none;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px; left: 0;
+  width: 0; height: 1px;
+  background: var(--c-teal);
+  transition: width 200ms ease;
+}
+.nav-link:hover { color: var(--c-ink); }
+.nav-link:hover::after { width: 100%; }
+
+/* Stakeholder columns */
+.stakeholder-col {
+  border-left: 2px solid transparent;
+  transition: border-color 150ms ease, background 150ms ease;
+  padding-left: 20px;
+}
+.stakeholder-col:hover {
+  border-left-color: var(--c-teal);
+  background: var(--c-surface);
+}
+
+/* CTA buttons */
+.btn-primary {
+  background: var(--c-ink);
+  color: var(--c-paper);
+  transition: background 150ms ease, transform 150ms ease;
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  font-family: var(--font-instrument), system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+}
+.btn-primary:hover {
+  background: var(--c-teal);
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--c-ink);
+  border: 1px solid var(--c-border);
+  transition: border-color 150ms ease, color 150ms ease;
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  font-family: var(--font-instrument), system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-ghost:hover {
+  border-color: var(--c-teal);
+  color: var(--c-teal);
+}
+
+.text-link {
+  color: var(--c-teal);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 150ms ease;
+}
+.text-link:hover {
+  border-bottom-color: var(--c-teal);
+}
+
+.intelligence-card {
+  border: 1px solid var(--c-border);
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+.intelligence-card.active {
+  border-color: var(--c-teal);
+}
+
+.arch-node {
+  transition: fill 200ms ease, stroke 200ms ease;
+  cursor: default;
+}
+.arch-node:hover {
+  fill: var(--c-steel);
+  stroke: var(--c-teal);
+}
+
+/* ── Scroll-progress bar at top of page ── */
+@keyframes scroll-progress {
+  from { width: 0%; }
+  to   { width: 100%; }
+}
+.scroll-bar {
+  position: fixed; top: 0; left: 0; height: 2px; z-index: 999;
+  background: var(--c-teal); transform-origin: left;
+}
+
+/* ── Custom cursor dot ── */
+.cursor-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--c-teal); opacity: 0.6;
+  position: fixed; pointer-events: none; z-index: 9998;
+  transform: translate(-50%, -50%);
+  transition: transform 80ms linear, opacity 200ms ease;
+}
+.cursor-ring {
+  width: 32px; height: 32px; border-radius: 50%;
+  border: 1px solid rgba(137,168,178,0.4);
+  position: fixed; pointer-events: none; z-index: 9997;
+  transform: translate(-50%, -50%);
+  transition: transform 200ms ease, width 200ms ease, height 200ms ease, opacity 200ms ease;
+}
+
+/* ── Card hover lift ── */
+.card-lift {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(26,45,51,0.08);
+}
+
+/* ── Diagram container ── */
+.diagram-wrap {
+  overflow: hidden;
+  border-radius: 8px;
+}
+.diagram-wrap svg {
+  display: block;
+  overflow: visible;
+}
+
+/* ── Stat number animate ── */
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Page-enter fade ── */
+@keyframes pageFade {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+main { animation: pageFade 0.4s ease forwards; }
+
+/* ── Responsive overrides ── */
+@media (max-width: 1024px) {
+  .demo-three-col { grid-template-columns: 1fr 1fr !important; }
+}
+@media (max-width: 768px) {
+  .demo-three-col { grid-template-columns: 1fr !important; }
+  .systems-grid   { grid-template-columns: 1fr !important; }
+  .market-grid    { grid-template-columns: 1fr !important; }
+  .stakeholder-grid { grid-template-columns: 1fr !important; }
+}

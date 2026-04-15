@@ -1,0 +1,46 @@
+▲ Next.js 16.2.3 (webpack)
+- Local:         http://localhost:3002
+- Network:       http://10.50.68.27:3002
+✓ Ready in 857ms
+  Skipping creating a lockfile at C:\Users\DELL\Downloads\Rent AI Web\rentai-web\.next\dev\lock because we're using WASM bindings
+
+○ Compiling / ...
+○ Compiling /_error ...
+ GET / 500 in 7.3s (next.js: 2.1s, application-code: 5.2s)
+ GET / 200 in 1475ms (next.js: 934ms, application-code: 540ms)
+ GET / 200 in 138ms (next.js: 6ms, application-code: 132ms)
+ GET / 200 in 222ms (next.js: 8ms, application-code: 214ms)
+ GET /waitlist 200 in 1350ms (next.js: 1243ms, application-code: 107ms)
+ GET /for-landlords 200 in 2.3s (next.js: 2.2s, application-code: 122ms)
+ GET /technology 200 in 985ms (next.js: 860ms, application-code: 125ms)
+ GET /how-it-works 200 in 1312ms (next.js: 1156ms, application-code: 156ms)
+ GET / 200 in 74ms (next.js: 24ms, application-code: 50ms)
+ GET /for-investors 200 in 1474ms (next.js: 1396ms, application-code: 78ms)
+ GET /waitlist 200 in 87ms (next.js: 27ms, application-code: 61ms)
+ GET / 200 in 97ms (next.js: 20ms, application-code: 77ms)
+ GET / 200 in 533ms (next.js: 5ms, application-code: 528ms)
+ GET /how-it-works 200 in 154ms (next.js: 45ms, application-code: 108ms)
+ GET /technology 200 in 102ms (next.js: 25ms, application-code: 77ms)
+ GET /for-landlords 200 in 77ms (next.js: 25ms, application-code: 52ms)
+ GET /for-investors 200 in 43ms (next.js: 5ms, application-code: 38ms)
+ GET /waitlist 200 in 51ms (next.js: 4ms, application-code: 47ms)
+New waitlist signup: yashbalan912005@gmail.com 2026-04-14T08:21:51.439Z
+ POST /api/waitlist 200 in 2.8s (next.js: 2.7s, application-code: 63ms)
+ GET /waitlist 200 in 240ms (next.js: 100ms, application-code: 140ms)
+ GET /waitlist 200 in 58ms (next.js: 3ms, application-code: 55ms)
+ GET /how-it-works 200 in 113ms (next.js: 24ms, application-code: 89ms)
+ GET /technology 200 in 102ms (next.js: 22ms, application-code: 81ms)
+ GET /for-landlords 200 in 64ms (next.js: 12ms, application-code: 52ms)
+ GET /for-investors 200 in 56ms (next.js: 16ms, application-code: 40ms)
+ GET /how-it-works 200 in 45ms (next.js: 3ms, application-code: 42ms)
+ GET /technology 200 in 58ms (next.js: 3ms, application-code: 55ms)
+ GET /how-it-works 200 in 70ms (next.js: 4ms, application-code: 66ms)
+ GET /technology 200 in 77ms (next.js: 4ms, application-code: 73ms)
+ GET /for-landlords 200 in 40ms (next.js: 3ms, application-code: 37ms)
+ GET /how-it-works 200 in 54ms (next.js: 4ms, application-code: 50ms)
+ GET /waitlist 200 in 69ms (next.js: 14ms, application-code: 55ms)
+ GET /how-it-works 200 in 63ms (next.js: 5ms, application-code: 58ms)
+ GET /technology 200 in 71ms (next.js: 5ms, application-code: 66ms)
+ GET /for-landlords 200 in 64ms (next.js: 14ms, application-code: 49ms)
+ GET /for-investors 200 in 36ms (next.js: 4ms, application-code: 32ms)
+ GET / 200 in 96ms (next.js: 38ms, application-code: 58ms)
